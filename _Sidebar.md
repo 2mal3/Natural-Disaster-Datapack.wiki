@@ -1,4 +1,4 @@
-# Natural Disaster Datapack
+## Natural Disaster Datapack
 
 ***
 
