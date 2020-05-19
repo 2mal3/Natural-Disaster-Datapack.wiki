@@ -5,7 +5,7 @@ This is the official wiki for the Natural Disasters Datapack by 2mal3. Here you 
 ***
 
 **Natural Disasters:**
-* Meteorite
+* [Meteorite](https://github.com/2mal3/Natural-Disaster-Datapack/wiki/Meteorite)
 * Thunderstorm
 * Disease
 * Hail
