@@ -19,6 +19,5 @@ This is the official wiki for the Natural Disasters Datapack by 2mal3. Here you 
 
 ***
 
-**Installing**
-
-**Uninstall**
+[Installing](https://github.com/2mal3/Natural-Disaster-Datapack/wiki/Installing)
+[Uninstall](https://github.com/2mal3/Natural-Disaster-Datapack/wiki/Uninstall)
