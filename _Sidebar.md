@@ -1,6 +1,4 @@
-### Natural Disaster Datapack
-
-[Home](https://github.com/2mal3/Natural-Disaster-Datapack/wiki)
+### [Natural Disaster Datapack](https://github.com/2mal3/Natural-Disaster-Datapack/wiki)
 
 ***
 
