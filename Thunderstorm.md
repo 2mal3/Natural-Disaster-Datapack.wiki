@@ -4,4 +4,4 @@ The thunderstorm usually lasts about 5 minutes.
 
 To start a thunderstorm manually, type `/function ndd.thunderstorm:create` into the chat.
 
-The occurrence and duration of the thunderstorm can be set in the [config file](https://github.com/2mal3/Natural-Disaster-Datapack/wiki/Config-File)
+The occurrence and duration of the thunderstorm can be set in the [config file](https://github.com/2mal3/Natural-Disaster-Datapack/wiki/Config-File).
