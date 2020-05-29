@@ -17,8 +17,8 @@
 
 ***
 
-Installing
+[Installing](https://github.com/2mal3/Natural-Disaster-Datapack/wiki/Installing)
 
-Uninstall
+[Uninstall](https://github.com/2mal3/Natural-Disaster-Datapack/wiki/Uninstall)
 
 ***
