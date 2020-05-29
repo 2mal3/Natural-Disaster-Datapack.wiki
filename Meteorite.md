@@ -3,3 +3,5 @@ Outside this radius and up to 150 blocks, all kinds of flammable blocks can catc
 Unless living creatures were directly connected to the impact point and protected by blocks, they suffer almost no damage.
 
 The meteorite impact can be caused manually with the command: `/function ndd.meteoroid:create`.
+
+In the Config file you can set whether the impact can happen.
