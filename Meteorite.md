@@ -4,4 +4,4 @@ Unless living creatures were directly connected to the impact point and protecte
 
 The meteorite impact can be caused manually with the command: `/function ndd.meteoroid:create`.
 
-In the Config file you can set whether the impact can happen.
+In the [config file](https://github.com/2mal3/Natural-Disaster-Datapack/wiki/Config-File) you can set that the impact can happen.
