@@ -1,6 +1,9 @@
 ### Natural Disaster Datapack
 
 ***
+[Home](https://github.com/2mal3/Natural-Disaster-Datapack/wiki)
+
+***
 
 **Natural Disasters:**
 * [Meteorite](https://github.com/2mal3/Natural-Disaster-Datapack/wiki/Meteorite)
