@@ -16,3 +16,11 @@
 * [Sandstorm](https://github.com/2mal3/Natural-Disaster-Datapack/wiki/Sandstorm)
 
 ***
+
+Installing
+
+Uninstall
+
+***
+
+***
