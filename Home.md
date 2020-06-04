@@ -1,6 +1,6 @@
 # Natural Disasters Datapack Wiki
 
-This is the official wiki for the Natural Disasters Datapack by 2mal3. Here you can find all information about the datapack and the natural disasters with their settings.
+This is the official wiki for the Natural Disasters Datapack by 2mal3. Here you can find all information about the datapack and the natural disasters with their settings.                                                   
 [Bug reporting](https://github.com/2mal3/Natural-Disaster-Datapack/wiki/Bug-reporting)
 
 ***
