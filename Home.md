@@ -8,7 +8,8 @@ The Natural Disaster Datapack adds over 10 different, adjustable and unique natu
 This datapack is still in development, so it is not yet balanced and bugs may occur. Therefore, I am open for more ideas for natural disasters and other things.
 
 [Bug reporting](https://github.com/2mal3/Natural-Disaster-Datapack/wiki/Bug-reporting)                               
-[Language Pack](https://github.com/2mal3/Natural-Disaster-Datapack/wiki/Language-Pack)
+[Language Pack](https://github.com/2mal3/Natural-Disaster-Datapack/wiki/Language-Pack)                                
+[API](https://github.com/2mal3/Natural-Disaster-Datapack/wiki/API)
 
 ***
 
