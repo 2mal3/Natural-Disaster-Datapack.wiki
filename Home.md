@@ -1,6 +1,12 @@
 # Natural Disasters Datapack Wiki
 
-This is the official wiki for the Natural Disasters Datapack by 2mal3. Here you can find all information about the datapack and the natural disasters with their settings.                                                   
+This is the official wiki for the Natural Disasters Datapack by 2mal3. Here you can find all information about the datapack and the natural disasters with their settings.
+
+***
+
+The Natural Disaster Datapack adds over 10 different, adjustable and unique natural disasters. These occur in Minecraft over a random period of one week to one month.
+This datapack is still in development, so it is not yet balanced and bugs may occur. Therefore, I am open for more ideas for natural disasters and other things.
+
 [Bug reporting](https://github.com/2mal3/Natural-Disaster-Datapack/wiki/Bug-reporting)
 
 ***
