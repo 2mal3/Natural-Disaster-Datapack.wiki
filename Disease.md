@@ -2,14 +2,14 @@ At the start of a disease, for each player, a living creature in its vicinity is
 To end the epidemic, you have to heal all infected creatures.
 
 Disease progression:
-* After XXX minutes an infected creature can infect another.
-* After XXX minutes you can recognize the infected by green particles.
-* After XXX minutes the first effect weakness 1 appears.
-* After XXX minutes, slowness 1 is added and the weakness increases by one level
-* Another XXX minutes later, mining fatigue 1 is added and all other effects are intensified.
-* XXX minutes later the levels of all effects increase.
-* After XXX minutes nausea is added.
-* After XXX minutes all effects increase again and you go blind and get damage until you die.
+* After 15 seconds an infected creature can infect another.
+* After 30 seconds you can recognize the infected by green particles.
+* After 45 seconds the first effect weakness 1 appears.
+* After 60 seconds, slowness 1 is added and the weakness increases by one level
+* Another 15 seconds later, mining fatigue 1 is added and all other effects are intensified.
+* 15 seconds later the levels of all effects increase.
+* After 105 seconds nausea is added.
+* After 120 seconds all effects increase again and you go blind and get damage until you die.
 
 To develop a remedy you need the individual parts of the remedy. These are dropped by infected animals with a 30% chance when they die. 9 of these remedy parts can be crafted into a remedy in the workbench.
 To heal living beings you have to drop the remedy near them. After that the symptoms will slowly regress, and they can no longer be infected.
