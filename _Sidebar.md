@@ -19,6 +19,7 @@
 * [Hurricane](https://github.com/2mal3/Natural-Disaster-Datapack/wiki/Hurricane)
 * [Blizzard](https://github.com/2mal3/Natural-Disaster-Datapack/wiki/Blizzard)
 * [Sandstorm](https://github.com/2mal3/Natural-Disaster-Datapack/wiki/Sandstorm)
+* [Volcano](https://github.com/2mal3/Natural-Disaster-Datapack/wiki/Volcano)
 
 ***
 
