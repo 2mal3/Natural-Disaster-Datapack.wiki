@@ -1,6 +1,6 @@
 In the config file all settings for the natural disaster datapack can be easily adjusted.
 Among other things, the duration of each natural disaster, whether certain disasters occur at all and whether messages should be sent in case of natural disasters.                                                                               
 You always have to use the number 1 or 0 for on or off or certain numbers for certain periods of time.                      
-More details are explained in the file (data > ndd > functions > config.mcfunction.                                                                                               
+More details are explained in the file (data > ndd.config > functions > config.mcfunction.                                                                                               
                        
-https://github.com/2mal3/Natural-Disaster-Datapack/blob/master/data/ndd/functions/config.mcfunction[Config file]
+https://github.com/2mal3/Natural-Disaster-Datapack/blob/master/data/ndd.config/functions/config.mcfunction[Config file]
