@@ -1,6 +1,7 @@
 ### [Natural Disaster Datapack](https://github.com/2mal3/Natural-Disaster-Datapack/wiki)
 
 ***
+[Commands](https://github.com/2mal3/Natural-Disaster-Datapack/wiki/Commands)                                                
 [Bug reporting](https://github.com/2mal3/Natural-Disaster-Datapack/wiki/Bug-reporting)                                                           
 [API](https://github.com/2mal3/Natural-Disaster-Datapack/wiki/API)
 
