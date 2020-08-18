@@ -1,4 +1,4 @@
-![Natural Disasters](https://i.imgur.com/JCnSj43.png)
+![Natural Disasters Wiki](https://i.imgur.com/JCnSj43.png)
 
 This is the official wiki for the Natural Disasters Datapack by 2mal3. Here you can find all information about the datapack and the natural disasters with their settings.
 
