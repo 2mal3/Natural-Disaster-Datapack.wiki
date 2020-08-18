@@ -1,3 +1,5 @@
+### This article will be updated soon. Currently the information is not up to date.
+***
 With the API of the Natural Disasters Datapack you can determine how often natural disasters occur, and how long they last.
 First you need to create the following functions tags:
 * `ndd_api:new_time` to modify the time between natural disasters
