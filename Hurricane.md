@@ -1,3 +1,4 @@
+![](https://github.com/2mal3/Natural-Disaster-Datapack/blob/master/images/hurricane.png)
 A hurricane creates a large swirling wind. This pulls creatures in a radius of 30 blocks into the air and into the center. Once the creatures are in the tornado they get hurt until they die or fall to the ground and die.                                                            
 In addition, blocks near the hurricane are lifted and pulled into it, where they are then thrown away.                                              
 There is also a thunderstorm during the hurricane, which is also dangerous and you can't sleep during it, which makes monsters a problem again.                                                                                               
