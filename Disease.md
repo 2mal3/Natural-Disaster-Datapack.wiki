@@ -13,8 +13,3 @@ Disease progression:
 
 To develop a remedy you need the individual parts of the remedy. These are dropped by infected animals with a 30% chance when they die. 9 of these remedy parts can be crafted into a remedy in the workbench.
 To heal living beings you have to drop the remedy near them. After that the symptoms will slowly regress, and they can no longer be infected.
-
-
-To start a disease manually, type `/function ndd.disease:create` into the chat.
-
-The occurrence of the disease can be set in the [config file](https://github.com/2mal3/Natural-Disaster-Datapack/wiki/Config-File).
