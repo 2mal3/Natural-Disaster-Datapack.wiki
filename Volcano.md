@@ -1,2 +1,3 @@
+![](https://github.com/2mal3/Natural-Disaster-Datapack/blob/master/images/volcan.png)
 Volcanoes are generated randomly in the Minecraft world in each biome. They contain valuable ores, but it is dangerous because there is a lot of lava in the volcano.                                                           
 There can also be an eruption where a lot of rock and lava is thrown out of the volcano and ignites the surrounding area. All creatures that are too close to the volcano will be set on fire and the player can see very little because of the ashes.
