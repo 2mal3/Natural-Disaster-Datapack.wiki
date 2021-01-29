@@ -1,3 +1,3 @@
-![](https://github.com/2mal3/Natural-Disaster-Datapack/blob/master/images/acid_rain.png)
+![Image](https://github.com/2mal3/core/blob/main/images/natural-disaster-datapack/acid_rain.png)
 In an acid rain the world is slowly dissolved by acid, except for obsidian, Bedrock and special blocks. Players who are in the open air during this time are poisoned until they can take shelter.                                             
 The acid rain usually lasts about 5 minutes.
