@@ -1,0 +1,1 @@
+Just replace the old datapack file with the new one and reload the world. The rest is done by the datapack.
