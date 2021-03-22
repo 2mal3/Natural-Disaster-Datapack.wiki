@@ -4,9 +4,8 @@ This is the official wiki for the Natural Disasters Datapack by 2mal3. Here you 
 
 ***
 
-The Natural Disaster Datapack adds over 11 different, adjustable and unique natural disasters. These occur in Minecraft over a random period of one week to one month.
-
-[Commands](https://github.com/2mal3/Natural-Disaster-Datapack/wiki/Commands)                                           
+The Natural Disaster Datapack adds over 10 different, adjustable and unique natural disasters. These occur in Minecraft over a random period of one week to one month.
+                                          
 [Bug reporting](https://github.com/2mal3/Natural-Disaster-Datapack/wiki/Bug-reporting)                                                           
 [API](https://github.com/2mal3/Natural-Disaster-Datapack/wiki/API)
 
