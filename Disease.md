@@ -1,3 +1,5 @@
+### No longer included in the latest version
+
 At the start of a disease, for each player, a living creature in its vicinity is infected with a deadly virus. These creatures can spread the disease by feeding another creature on 2 blocks.
 To end the epidemic, you have to heal all infected creatures.
 
@@ -13,3 +15,11 @@ Disease progression:
 
 To develop a remedy you need the individual parts of the remedy. These are dropped by infected animals with a 30% chance when they die. 9 of these remedy parts can be crafted into a remedy in the workbench.
 To heal living beings you have to drop the remedy near them. After that the symptoms will slowly regress, and they can no longer be infected.
+
+***
+
+## History:
+
+Version | Change |
+--------|--------|
+2.0.0   | Removed|
