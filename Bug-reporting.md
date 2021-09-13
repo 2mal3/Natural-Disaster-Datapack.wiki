@@ -1,3 +1,0 @@
-If you find a bug in the datapack, it would be very helpful to report it to me.                                                          
-You can do this either on the [Planet Minecraft](https://www.planetminecraft.com/data-pack/natural-disaster-4574511/) website as a comment or on the [GitHub](https://github.com/2mal3/Natural-Disaster-Datapack/issues) website as an issue.                                        
-To help me better, it would also be handy if you debug the datapack. You can do this by simply clicking on Debug datapack in the datapack menu and write the displayed message into the bug report.
