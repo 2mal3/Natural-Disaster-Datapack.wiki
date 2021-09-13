@@ -8,3 +8,8 @@ You do this by executing a function with the following command from the function
 ```
 data modify storage 2mal3:nadi plugins append value {name: "<plugin name>", description: "<description>", author: "<your name>"}
 ```
+
+## Things you can do
+* [Create a natural disaster](https://github.com/2mal3/Natural-Disaster-Datapack/wiki/Create-a-natural-disaster)
+* [Modify a default natural disaster](https://github.com/2mal3/Natural-Disaster-Datapack/wiki/Modify-a-default-natural-disaster)
+* [Change time within a natural disasters happen](https://github.com/2mal3/Natural-Disaster-Datapack/wiki/Change-time-within-a-natural-disasters-happen)
