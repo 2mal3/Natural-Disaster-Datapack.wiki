@@ -1,0 +1,2 @@
+You can change the time with which natural disasters happen.  
+Each time a new time is generated until the next natural disaster, the function tag `2mal3:nadi/api/new_time` is called. There you can write a function that changes the time. The time is stored in the score `%time` in `nadi.data`, so you can easily edit it (data in minutes). 
