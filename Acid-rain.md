@@ -9,4 +9,5 @@ The acid rain usually lasts about 10 minutes.
 
 Version | Change |
 --------|--------|
+2.1.0   | Damage changed to wither damage; Gives damage to all entities; Etching effect slightly increased |
 2.0.0   | More blocks will be removed; Better particles |
