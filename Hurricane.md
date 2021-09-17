@@ -11,4 +11,5 @@ The hurricane usually lasts about 10 minutes.
 
 Version | Change |
 --------|--------|
+2.1.0   | Increased damage |
 2.0.0   | Added a certain probability that there is an explosion nearby; Added that blocks thrown by the hurricane cause damage; Probability and radius of falling blocks increased; Moves 3x faster; More random directions for thrown away blocks; Block converter updated |
