@@ -1,4 +1,4 @@
-![Image](https://github.com/2mal3/core/blob/main/images/natural-disaster-datapack/drought.png)
+![Image](https://github.com/2mal3/Natural-Disaster-Datapack/blob/main/images/drought.png)
 
 During a drought the environment around the players turns into a dead desert.
 Water, ice, grass and leaves die, flowers dry up. All earth becomes sand and stone becomes sandstone. And all the lakes you feed on dry up.                                                                                   
