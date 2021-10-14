@@ -1,4 +1,4 @@
-![Natural Disasters Datapack](https://github.com/2mal3/core/blob/main/images/natural-disaster-datapack/natural_disasters.png)
+![Natural Disasters Datapack](https://github.com/2mal3/Natural-Disaster-Datapack/blob/main/images/natural_disasters.png)
 
 This is the official wiki for the Natural Disasters Datapack by 2mal3. Here you can find all information about the datapack and the natural disasters with their settings.
                                           
