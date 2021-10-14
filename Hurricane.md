@@ -1,4 +1,4 @@
-![Image](https://github.com/2mal3/core/blob/main/images/natural-disaster-datapack/hurricane.png)
+![Image](https://github.com/2mal3/Natural-Disaster-Datapack/blob/main/images/hurricane.png)
 
 A hurricane creates a large swirling wind. This pulls creatures in a radius of 30 blocks into the air and into the center. Once the creatures are in the tornado they get hurt until they die or fall to the ground and die.                                                            
 In addition, blocks near the hurricane are lifted and pulled into it, where they are then thrown away.                                              
